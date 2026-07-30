@@ -9,10 +9,3 @@ applications:
       - name: zip
         type: string
         default: "80302"
-  - name: crude-oil-futures
-    dir: ./apps/oil
-    script: ./main.py
-    args:
-      - name: port
-        type: int
-        default: 8091
