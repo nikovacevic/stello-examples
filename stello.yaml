@@ -15,3 +15,14 @@ applications:
         description: ZIP code to show first.
         type: string
         default: "80302"
+
+  - name: csv-explorer
+    description: Browse, filter, and query a CSV or Parquet file in the terminal.
+    dir: ./apps/csv-explorer
+    runtime: python@3.13
+    run: python main.py
+    args:
+      - name: file
+        description: CSV or Parquet file to open. "sample" opens the coffee orders that come with it.
+        type: string
+        default: sample

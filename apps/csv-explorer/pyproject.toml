@@ -1,0 +1,19 @@
+[project]
+name = "csv-explorer"
+version = "0.1.0"
+description = "Browse, filter, and query CSV and Parquet files in the terminal."
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.4",
+    "textual>=6",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+# Stello starts the app with `uv run`, which would otherwise install the dev group for users too.
+default-groups = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
