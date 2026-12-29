@@ -1,11 +1,17 @@
+description: Example apps for stello.
 applications:
   - name: weather
+    description: Forecast, live radar, and weather alerts for a US ZIP code.
     dir: ./apps/weather
-    script: ./main.py
+    runtime: node@24
+    build: npm run build
+    run: node server.js
     args:
       - name: port
+        description: Port to serve the web UI on.
         type: int
         default: 8090
       - name: zip
+        description: ZIP code to show first.
         type: string
         default: "80302"
